@@ -13,11 +13,11 @@
 </head>
 <body>
   <h1>Privacy Policy: Sofar</h1>
-  <p class="muted">Last updated: 21 October 2026</p>
+  <p class="muted">Last updated: 18 November 2026</p>
 
   <p>Sofar keeps your life atlas on your phone. There is no Sofar account, no sign-in, no
   analytics, no advertising, no crash reporting and no tracking SDK. Logging and viewing your
-  places work offline. A few things can leave your phone: place-name lookups you can switch off,
+  places work offline. A few things can leave your phone: place-name lookups,
   Google Play for the optional purchase, and the backups, exports and shares you choose to make.
   One optional feature, Stays, uses your location in the background, and only after you turn
   it on. It is described below.</p>
@@ -35,15 +35,12 @@
     <li>Your places and visits: coordinates and how accurate each reading was, dates and times,
     names, street, city and country, categories, notes and tags. This includes places you log,
     places you add by hand and places you import from photos.</li>
-    <li>New places beyond the free allowance, whether you logged or imported them. They are kept
-    with all their data as ghost pins, outside your stats, and join your atlas if you unlock
-    Sofar Complete.</li>
     <li>For each visit imported from a photo, a reference to that photo in your library and the
     time it was taken. Sofar keeps the reference, not a copy of the photo.</li>
     <li>Statistics, medals, trips and streaks computed from your own places.</li>
     <li>Your preferences, and whether you have unlocked Sofar Complete.</li>
     <li>An installation identifier that the app uses to recognise its own backups.</li>
-    <li>Nearby place names received from Photon, kept for up to thirty days (see Place
+    <li>Nearby place names received from Photon, which Sofar reuses for up to thirty days (see Place
     names).</li>
     <li>If you turn on Stays, the information it needs to work, described under Location.</li>
     <li>If you add the home-screen widget, the images it shows.</li>
@@ -63,7 +60,7 @@
   file to an app you choose. The JSON file is the complete backup; GPX and CSV are for other apps
   and do not restore an atlas. Backup and export files are ordinary readable files that Sofar
   does not encrypt. They can contain your coordinates, dates, notes, visits you moved to the
-  trash, ghost pins, photo references, your preferences and the installation identifier, so keep
+  trash, photo references, your preferences and the installation identifier, so keep
   them somewhere you trust. When you restore from a backup, Sofar first saves a copy of your
   current atlas, then adds what the file holds, recognising places and visits that are already
   on your phone so they are not doubled.</p>
@@ -105,7 +102,7 @@
   separate from Sofar.</p>
 
   <h2>Place names</h2>
-  <p>Unless you turn on Place names offline in Settings, Sofar asks your phone's built-in
+  <p>Sofar asks your phone's built-in
   geocoder, provided by your phone's maker and usually Google, for a street and city name, and for the
   names of nearby buildings and places it can offer you as suggestions. The
   geocoder receives the exact coordinates of a place. It is asked for each new place the next
@@ -116,10 +113,10 @@
   the map is, where it receives the text you typed followed by the name of the region and country the map is
   showing, such as Abu Dhabi, United Arab Emirates, unless you typed a place after the name yourself. It
   receives no coordinate with a search. Your phone's maker may use a network
-  connection to answer, under its own privacy policy. Turning on Place names offline stops every
-  new naming request; places then keep their coordinates and their country, which Sofar resolves
-  from map data bundled inside the app. With it on, search asks only your own atlas and the list
-  of countries built into the app. It cannot undo a request that was already made.</p>
+  connection to answer, under its own privacy policy. Without a network connection these lookups cannot be made: a new place keeps its coordinates
+  and its country, which Sofar resolves from map data bundled inside the app, and Sofar asks again
+  the next time it opens; search then finds only places in your own atlas and the countries built
+  into the app.</p>
   <p>Nearby place suggestions use OpenStreetMap data. When you log a new place, log again at a place that still has its automatic name, or tap More nearby on the
   log sheet, Sofar sends that place's coordinate, rounded to
   about 100 metres, over an encrypted connection to Photon, a free public service run by komoot
@@ -133,8 +130,9 @@
   English, French or German. Like any internet request, the service can see your phone's network
   address and the time. It carries no account or device identifier. Rounding makes the coordinate
   less precise; it does not make the request anonymous, and what Photon keeps is governed by
-  komoot's own terms. Sofar keeps the answers on your phone for up to thirty days, sends no
-  request while Place names offline is on, and deletes the saved answers when you turn it on. It
+  komoot's own terms. Sofar saves the answers on your phone, so it does not ask twice about the same spot, and reuses
+  each one for up to thirty days; they stay in the app's private storage until newer answers
+  replace them, or until you uninstall Sofar or clear its storage. It
   never applies a suggestion without your tap. Map data: OpenStreetMap contributors, ODbL,
   openstreetmap.org/copyright.</p>
 
